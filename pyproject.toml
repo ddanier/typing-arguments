@@ -10,7 +10,7 @@ requires-python = ">=3.10"
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/team23/typing-arguments"
+Repository = "https://github.com/ddanier/typing-arguments"
 
 [project.optional-dependencies]
 pydantic = [
